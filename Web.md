@@ -4,7 +4,7 @@ Easel에서 WEB에 관련된 내용을 담습니다.
 
 ## Yellow Page
 
-- [📌 코딩 컨벤션](https://github.com/sgdevcamp2023/palette)
+- [📌 코딩 컨벤션](https://github.com/sgdevcamp2023/palette/wiki/Web#코딩-컨벤션)
 - [⚙️ 기술 스택](https://github.com/sgdevcamp2023/palette)
 - [🤔 고민 거리](https://github.com/sgdevcamp2023/palette)
 
