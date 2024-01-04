@@ -16,7 +16,7 @@ Easel에서 WEB에 관련된 내용을 담습니다.
     </tr>
     <tr align="center">
         <td>
-            <img src="https://github.com/poiu694.png" style="max-width: 30px">
+            <img src="https://github.com/poiu694.png">
             <br>
             <a href="https://github.com/poiu694"><I>poiu694</I></a>
         </td>
