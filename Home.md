@@ -15,7 +15,7 @@
 
 “트위터 클론 프로젝트”는 두 달이라는 기간 동안 **논리력을 갖추어 선택의 근거를 설명하는 역량을 갖춘 개발자가 되자**는 목적과 트위터의 주요 기능 구현과 시스템 디자인을 통해 **대용량 트래픽을 처리 경험과 시스템의 가용성과 유연성을 확보하기 위한 견고한 아키텍처를 설계한다는** 목표를 달성하고자 하는 프로젝트 입니다.
 
-## Yellow Page
+## Yellow Page 📒
 
 - [💡 기능 명세서](https://github.com/sgdevcamp2023/palette)
 - [🏞️ 그라운드룰](https://github.com/sgdevcamp2023/palette)
@@ -24,10 +24,10 @@
 - [🗄 DB 스키마](https://github.com/sgdevcamp2023/palette)
 - [🏛️ 아키텍처](https://github.com/sgdevcamp2023/palette)
 - [📒 PMP](https://github.com/sgdevcamp2023/palette)
-- [🖌️ Figma](https://www.figma.com/file/S3iO91Z195t1IbZNnux9yi/Easel?type=design&node-id=0-1&mode=design&t=xrO1rboMxENwN1r3-11)
+- [📖🖌️ Figma](https://www.figma.com/file/S3iO91Z195t1IbZNnux9yi/Easel?type=design&node-id=0-1&mode=design&t=xrO1rboMxENwN1r3-11)
 - [🗂️ Notion](https://www.notion.so/doxx/Palette-2683105cc3484db5bfc123d44eca41d4?pvs=4)
 
-## Team SCC
+## Team SCC 👩🏻‍🎨
 
 <table>
     <tr align="center">
