@@ -33,7 +33,7 @@
 - [🌎 Web WIKI](https://github.com/sgdevcamp2023/palette/wiki/Web)
 
 
-## Team SCC 👩🏻‍🎨
+## Team 👩🏻‍🎨
 
 <table>
     <tr align="center">
